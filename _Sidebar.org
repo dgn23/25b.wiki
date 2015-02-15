@@ -1,0 +1,18 @@
+* Links to Major Topics in this Wiki:
+
+** Descartes 
+
+** Spinoza
+
+** Locke
+
+** Leibniz
+
+** Glossary
+
+* Other Useful Links:
+
+- [[http://github.com/dgn23][My Git Homepage]]
+- [[http://plato.stanford.edu][Stanford Encyclopedia of Philosophy]]
+
+
